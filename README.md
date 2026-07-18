@@ -1,2 +1,2 @@
 # Calculator
-Just a calculator 
+Just a very simple calculator
